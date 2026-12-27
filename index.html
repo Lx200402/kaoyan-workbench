@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>考研工作台</title>
+  <meta name="description" content="机械考研专属的本地优先学习工作台：倒计时、学习计划、错题本、知识点与灵活学习节奏。">
+  <meta name="theme-color" content="#2b4bf2">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="考研工作台">
+  <link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="主导航"></aside>
+    <main class="main">
+      <div id="view" class="view"></div>
+    </main>
+    <nav class="tabbar" id="tabbar" aria-label="底部导航"></nav>
+  </div>
+  <div id="print-root" aria-hidden="true"></div>
+  <div id="modal-host"></div>
+  <div id="toast-host" class="toast-host" aria-live="polite"></div>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
